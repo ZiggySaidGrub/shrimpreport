@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>7304854</title>
+        <style>
+            @font-face {
+                font-family: "Renogare";
+                src: url("Renogare.ttf");
+            }
+
+            html, body {
+                margin: 0;
+                height: 100%;
+                overflow: hidden;
+            }
+
+            body {
+                background-color: black;
+                color: white;
+                text-align: center;
+                font-family: "Renogare";
+            }
+
+            .container {
+                position: absolute;
+                display: grid;
+                place-items: center;
+                width: 100%;
+                height: 100%;
+            }
+
+            img {
+                height: 25%;
+            }
+            
+            #shrimp {
+                bottom: 10%;
+            }
+
+            #population {
+                top: 10%;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container" id="shrimp">
+            <img src="shrimp.png">
+        </div>
+        <div class="container" id="population">
+            Current Population:<br>
+            7304854
+        </div>
+    </body>
+</html>
