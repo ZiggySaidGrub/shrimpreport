@@ -20,7 +20,6 @@ numbers.forEach(element => {
         selected.push(element);
         move(element, 10)
         if (selected.length >= 7) {
-            console.log("win")
             redirect()
         }
     });
@@ -47,5 +46,5 @@ async function move(element, pos) {
 
 async function redirect() {
     await new Promise((resolve) => setTimeout(resolve, 1000));
-    window.location.href = "wherever"
+    window.location.href = "mosaic/"
 }
