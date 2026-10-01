@@ -46,5 +46,5 @@ async function move(element, pos) {
 
 async function redirect() {
     await new Promise((resolve) => setTimeout(resolve, 1000));
-    window.location.href = "mosaic/"
+    window.location.href = "blinding-headlights/"
 }
