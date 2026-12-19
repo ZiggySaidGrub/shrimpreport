@@ -27,11 +27,23 @@
                 width: 100%;
                 height: 100%;
             }
+
+            #video {
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%, -50%);
+                /* pointer-events: none; */
+                height: 100%;
+            }
         </style>
     </head>
     <body>
         <div class="container">
-            
+            <video id="video" controls>
+                <source src="blinding headlights.mp4" type="video/mp4">
+                YOUR TAKING TOO LONG
+            </video>
         </div>
     </body>
 </html>
