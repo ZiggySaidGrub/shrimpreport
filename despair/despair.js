@@ -7,7 +7,7 @@ if (Date.now() / 1000 < 1798185600) {
     
     const interval = setInterval(()=>{
         let now = Date.now() / 1000;
-        let target = 1798783200;
+        let target = 1798441200;
     
         let seconds = target - now;
 
